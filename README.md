@@ -15,8 +15,8 @@ Visit the [Releases page](https://github.com/Gowtham-779/sebylo/releases) for th
 
 | Platform | How to use Sebylo |
 | --- | --- |
-| Windows 10/11 (x64) | Download `Sebylo-Windows-x64.exe` and run setup, or use the browser app. |
-| Android 7 and newer | Download `Sebylo-Android.apk` and install from your Files app, if Android permits. Alternatively use the browser app. |
+| Windows 10/11 (x64) | [Download Windows installer](https://github.com/Gowtham-779/sebylo/releases/download/v3.0.0-review.12/Sebylo-Windows-x64.exe) and run setup, or use the browser app. |
+| Android 7 and newer | [Download Android APK](https://github.com/Gowtham-779/sebylo/releases/download/v3.0.0-review.12/Sebylo-Android.apk) and install from your Files app, if Android permits. Alternatively use the browser app. |
 | macOS | [Open the web app](https://gowtham-779.github.io/sebylo/) in Safari, Chrome or Edge. Install it using the browser menu. |
 | iPhone / iPad | [Open the web app](https://gowtham-779.github.io/sebylo/) in Safari, then add it to your Home Screen. |
 | Linux | [Open the web app](https://gowtham-779.github.io/sebylo/) in a supported browser. |
@@ -115,3 +115,4 @@ Bug reports, feature requests and pull requests are welcome. Read [CONTRIBUTING.
 The original Sebylo code is available under the [MIT License](LICENSE). The bundled heic-to/libheif decoder uses separate LGPL terms. Its license and exact upstream npm package are included in `docs/`, with upstream source references. JSZip is distributed with its retained license notices. See [Third-party notices](docs/ThirdPartyNotices.txt) for attribution, source and replacement instructions.
 
 The test image is from libheif's publicly available [v1.23.7 test data](https://github.com/strukturag/libheif/tree/v1.23.7/tests/data).
+

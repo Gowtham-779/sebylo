@@ -32,7 +32,7 @@ For iOS on a Mac:
     gem install xcodeproj
     npm run prepare:ios
 
-Run `npx cap open android` or `npx cap open ios` to open the native project. The generated directories can be regenerated from the tracked source. The private GitHub workflow builds both mobile targets and signs Android with a review key stored in Actions secrets. iOS signing remains a separate Apple-authorized step.
+Run `npx cap open android` or `npx cap open ios` to open the native project. The generated directories can be regenerated from the tracked source. The manual GitHub Actions workflow builds both mobile targets and signs Android with a review key stored in Actions secrets. iOS signing remains a separate Apple-authorized step.
 
 ## Device review checklist
 
@@ -43,4 +43,5 @@ Run `npx cap open android` or `npx cap open ios` to open the native project. The
 - Review large batches, orientation, rotation, safe areas and dark mode.
 
 The CI builds and browser tests complement physical-device tests. Complete the checklist before publishing to app stores.
+
 
