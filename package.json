@@ -1,0 +1,1 @@
+{"name":"sebylo","private":true,"type":"module","scripts":{"test":"node tests/cross-platform.mjs && node tests/functional.mjs"},"devDependencies":{"playwright":"1.57.0"}}

@@ -1,0 +1,12 @@
+Sebylo uses the following third-party components:
+
+heic-to 1.6.7 (Hopper Gee) — LGPL-3.0 or later. Includes the libheif 1.23.7 decoder.
+The unmodified distributed decoder is in heic-to.js and may be replaced independently.
+The upstream npm package with source and build files is supplied in heic-to-source.tgz.
+License: heic-to-LICENSE.txt
+Source: https://github.com/hoppergee/heic-to
+Exact package: https://registry.npmjs.org/heic-to/-/heic-to-1.6.7.tgz
+libheif source: https://github.com/strukturag/libheif/tree/v1.23.7
+
+Microsoft WebView2 SDK 1.0.2903.40 — see WebView2-License.txt and WebView2-Notice.txt.
+JSZip 3.10.1 — MIT or GPL-3.0. Copyright and license references retained in jszip.min.js. Source: https://github.com/Stuk/jszip/tree/v3.10.1

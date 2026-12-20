@@ -1,0 +1,16 @@
+windows/payload/
+windows/dependencies/
+windows/MicrosoftEdgeWebview2Setup.exe
+dist/
+node_modules/
+playwright-report/
+test-results/
+port.py
+mobile-fix.py
+
+mobile/node_modules/
+mobile/www/
+mobile/android/
+mobile/ios/
+
+mobile/__pycache__/

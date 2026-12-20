@@ -1,0 +1,22 @@
+{
+  "name": "sebylo-mobile",
+  "version": "3.0.0-review.12",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare:web": "node prepare-web.mjs",
+    "prepare:android": "npm run prepare:web && cap add android && node configure-native.mjs android && cap sync android",
+    "prepare:ios": "npm run prepare:web && cap add ios && node configure-native.mjs ios && cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "8.7.1",
+    "@capacitor/android": "8.7.1",
+    "@capacitor/ios": "8.7.1",
+    "@capacitor/filesystem": "8.1.6",
+    "@capacitor/share": "8.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.7.1",
+    "esbuild": "0.28.2"
+  }
+}
